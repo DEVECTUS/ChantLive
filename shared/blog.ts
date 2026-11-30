@@ -19,6 +19,60 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "write-first-shift-volunteer-arrival-instructions",
+    title: "How to Write First-Shift Volunteer Arrival Instructions",
+    description: "Give first-time event volunteers clear sign-up, arrival and check-in instructions with a one-page template they can read before travelling.",
+    publishedAt: "2026-11-30",
+    category: "Organizing",
+    readingMinutes: 4,
+    tags: ["volunteers", "event communication", "community events"],
+    sections: [
+      {
+        heading: "Tell Volunteers Whether They Are Expected",
+        paragraphs: [
+          "A public event listing tells someone that an event is planned. It may not tell a new volunteer whether to book a shift, wait for confirmation or walk in. Start your arrival instructions with the rule that applies to this specific shift. If people need confirmation, say what it looks like and who sends it.",
+          "The practical question came from a public OneMealForward task about drafting a first-time volunteer handout without confusing a public schedule with permission to attend: https://github.com/gsel001/one-meal-forward/issues/38",
+          "No current AnswerThePublic report was available for this article. The fallback was the public task and first-day guidance from Volunteer Ireland, which recommends planning how the volunteer will be welcomed and supported: https://www.volunteer.ie/resource_library/preparing-for-a-volunteers-first-day/",
+        ],
+      },
+      {
+        heading: "Fill In This One-Page Arrival Card",
+        paragraphs: [
+          "Use the same card in approved confirmation messages and at the welcome desk. Make it readable as plain text. Keep the headings even when you print it, and spell out any link that would otherwise appear only as a QR code.",
+        ],
+        bullets: [
+          "SHIFT: Date, time zone, role and whether sign-up or confirmation is required.",
+          "ARRIVE: Volunteer arrival time, site address and the specific check-in entrance.",
+          "CHECK IN: Desk or named role to ask for, and the first thing to do there.",
+          "ACCESS: Verified route or arrangements, and a contact for anything still unclear.",
+          "CHANGE: Official place to check updates and what to do if running late.",
+          "REVIEW: Who confirmed these instructions and when the team should check them again.",
+        ],
+      },
+      {
+        heading: "Separate Volunteer Arrival From Public Opening",
+        paragraphs: [
+          "Put two times on separate lines instead of asking volunteers to work backwards from the public opening. Fictional example: 'Volunteer check-in: 8:30 a.m. at the welcome desk by the side entrance. Doors open to visitors: 9:00 a.m. This shift requires a confirmation from the volunteer coordinator.'",
+          "If a recurring listing and a dated notice give different instructions, ask the coordinator which applies before circulating a handout. Do not fill in an entrance, check-in rule or access arrangement from habit. Leave it marked 'confirm with the coordinator' until checked.",
+        ],
+      },
+      {
+        heading: "Rehearse One Routine Change",
+        paragraphs: [
+          "Give a helper the fictional arrival card without explaining it. Ask whether they are expected, where to go and whom to ask for. Then change one routine detail, such as the name of the check-in desk. Check whether the volunteer would find the updated instruction before travelling and whether a person without a phone would get the same answer at the venue.",
+          "The event's approved update channel remains the record. At the venue, a greeter and a sign may be all you need. If a phone-readable cue is also useful, use a separate fictional ChantLive event: add the updated line as a chant, open Participant Access to get the participant link, select Go Live, and then Push Live on the new cue. Open the participant link separately and check that it shows the intended text. This is a supplemental display, not shift confirmation or an emergency alert.",
+        ],
+      },
+      {
+        heading: "Retire Instructions That No Longer Apply",
+        paragraphs: [
+          "Assign one person to update the card and remove stale copies. When a shift passes, label the dated instructions as past rather than reusing their arrival time for the next shift. Publish a replacement only when the coordinator confirms the next details.",
+          "Keep any volunteer names, registration details and private access requests in the organiser's approved private channel, not on a shared sign or live display. The card is ready when a newcomer can find the current check-in instruction without guessing or asking several people.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "publish-event-accessibility-information-without-guessing",
     title: "Publish Event Accessibility Information Without Guessing",
     description: "Use a verified accessibility-information card to separate venue facts, event arrangements and unknown details before publishing a community event.",

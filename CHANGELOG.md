@@ -4,6 +4,14 @@ All notable public changes to ChantLive are generated from `shared/changelog.jso
 
 Use GitHub Issues and pull requests for implementation details, then add approved user-facing changes to the structured changelog data before a release.
 
+## 1.1.106 - 30 November 2026
+
+A practical guide to writing clear arrival instructions for first-time event volunteers.
+
+### Documentation
+
+- First-shift volunteer arrival guide: Use a reusable arrival card to separate shift confirmation, volunteer check-in and public opening times. [Read the guide](/blog/write-first-shift-volunteer-arrival-instructions)
+
 ## 1.1.105 - 23 November 2026
 
 A practical guide to publishing useful event accessibility information without turning unknown details into claims.
