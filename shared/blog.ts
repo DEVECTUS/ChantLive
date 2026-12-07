@@ -19,6 +19,58 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "announce-last-minute-event-room-change",
+    title: "How to Announce a Last-Minute Room Change",
+    description: "Use a short notice and a two-point check to help attendees find the new room, even when they have an old schedule or no phone.",
+    publishedAt: "2026-12-07",
+    category: "Organizing",
+    readingMinutes: 4,
+    tags: ["community events", "schedule changes", "event communication"],
+    sections: [
+      {
+        heading: "Answer the Question Before People Leave for the Room",
+        paragraphs: [
+          "An attendee with a printed programme and an attendee looking at the latest schedule should end up at the same door. The DH2026 FAQ asks how attendees will learn about room changes or cancellations. The organisers named a current digital programme and paired digital updates with notices at the information desk: https://dh2026.adho.org/dh2026-faq/",
+          "AnswerThePublic's landing page was available, but no current question report was accessible for this article. The conference FAQ supplied the audience question; it does not establish search volume.",
+        ],
+      },
+      {
+        heading: "Confirm the Change Before Publishing",
+        paragraphs: [
+          "Ask the programme lead to confirm the session, new room, start time, and whether the agreed access arrangements still apply. If a detail is unknown, mark it pending and say when or where the next confirmed update will appear.",
+          "Update the designated schedule or information desk record first. Keep one person responsible for the notice and one helper checking that the old location no longer sends people the wrong way.",
+        ],
+      },
+      {
+        heading: "Copy This Room-Change Notice",
+        bullets: [
+          "SESSION: [Name] has moved from [old room] to [new room].",
+          "TIME: [Local time]. [State whether the time changed.]",
+          "NEXT: [Simple direction or verified meeting point.]",
+          "HELP: [Verified help desk or steward location.]",
+          "UPDATED: [Local time and date]. Current schedule: [readable link or desk location].",
+        ],
+        paragraphs: [
+          "Fictional example: The repair workshop has moved from Room A to Room C. It still starts at 2:30 p.m. Use the east corridor; ask at the welcome desk for directions. Updated at 2:05 p.m.",
+        ],
+      },
+      {
+        heading: "Put the Correction Where the Old Schedule Sends People",
+        paragraphs: [
+          "Post the same plain-text message at the old room, the help desk and the usual digital channel. Read it aloud where attendees are already gathered. If the event has remote participants, say explicitly whether their joining instructions have changed rather than leaving them to infer it.",
+          "If you already use ChantLive and attendees have the participant link, a short live cue can repeat the confirmed notice. In a fictional organiser rehearsal, prepare the notice as a chant, open Participant Access for the link, select Go Live, then use Push Live on the notice. Ask a helper to open the participant link and read back the room and time. Keep the schedule, signs and stewards as the primary channels. A live cue is not an emergency alert or a guarantee that someone saw the message.",
+        ],
+      },
+      {
+        heading: "Run a Two-Point Check",
+        paragraphs: [
+          "Give one volunteer the old programme and another the current schedule. Ask each where they would go, when the session starts and who could help. Check their answers at the old door and the help desk. Fix any disagreement before relying on the notice.",
+          "Once the session is over, remove the temporary notice and keep the corrected schedule in the event record. A later export or a fresh print date is not proof that a room was rechecked.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "write-first-shift-volunteer-arrival-instructions",
     title: "How to Write First-Shift Volunteer Arrival Instructions",
     description: "Give first-time event volunteers clear sign-up, arrival and check-in instructions with a one-page template they can read before travelling.",

@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "1.1.107",
+      "releasedAt": "2026-12-07",
+      "summary": "A practical guide to announcing a last-minute room change.",
+      "items": [{
+        "id": "cl-2026-12-07-room-change",
+        "title": "Room-change announcement guide",
+        "description": "Use a reusable notice and a two-point check to keep printed and digital instructions aligned.",
+        "type": "docs",
+        "visibility": "public",
+        "dateAdded": "2026-12-07",
+        "links": [{ "label": "Read the guide", "url": "/blog/announce-last-minute-event-room-change" }]
+      }]
+    },
+    {
       "version": "1.1.106",
       "releasedAt": "2026-11-30",
       "summary": "A practical guide to writing clear arrival instructions for first-time event volunteers.",

@@ -4,6 +4,14 @@ All notable public changes to ChantLive are generated from `shared/changelog.jso
 
 Use GitHub Issues and pull requests for implementation details, then add approved user-facing changes to the structured changelog data before a release.
 
+## 1.1.107 - 7 December 2026
+
+A practical guide to announcing a last-minute room change.
+
+### Documentation
+
+- Room-change announcement guide: Use a reusable notice and a two-point check to keep printed and digital instructions aligned. [Read the guide](/blog/announce-last-minute-event-room-change)
+
 ## 1.1.106 - 30 November 2026
 
 A practical guide to writing clear arrival instructions for first-time event volunteers.
