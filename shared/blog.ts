@@ -19,6 +19,57 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "share-hybrid-workshop-breakout-instructions",
+    title: "How to Share Breakout Instructions in a Hybrid Workshop",
+    description: "Give people in the room and online the same breakout task, timing, and return instructions with a reusable cue card.",
+    publishedAt: "2026-12-14",
+    category: "Organizing",
+    readingMinutes: 4,
+    tags: ["hybrid workshops", "breakout groups", "event communication"],
+    sections: [
+      {
+        heading: "Give the Task Before People Split Up",
+        paragraphs: [
+          "Say the task aloud and share it in plain text before people move to a table or join a breakout room. A slide can introduce the activity, but it should not be the only place to find the instructions once the group has moved on.",
+          "Charles Sturt University's breakout-room guide asks how facilitators can share information with learners in separate rooms: https://cdn.csu.edu.au/__data/assets/pdf_file/0007/3438772/Zoom-Essentials-Breakout-Rooms-1.pdf#page=6. AnswerThePublic's landing page was available, but no current question report was accessible. The guide supplied the audience question, not a search-volume estimate.",
+        ],
+      },
+      {
+        heading: "Copy This Breakout Cue Card",
+        paragraphs: [
+          "Write one card for each activity. Keep it as selectable text online and make a matching table copy for people in the room. Put the task and return time on separate lines.",
+        ],
+        bullets: [
+          "TASK: [One action the group should take.]",
+          "RESULT: [One thing to bring back, and where to put it.]",
+          "RETURN: [Time with time zone, and where to go.]",
+          "HELP: [How to reach the facilitator from the room or online.]",
+        ],
+      },
+      {
+        heading: "Give Both Groups the Same Version",
+        paragraphs: [
+          "Fictional example: 'List two ideas for the next library workshop. Pick one to share aloud or type in the main chat. Return to the main session at 6:20 p.m. Sydney time. Ask the table host or online co-host for help.'",
+          "Assign a facilitator to confirm that the online copy and table copy agree. MITRE's hybrid workshop case study recommends preparing print and online materials in advance and having someone monitor the remote side: https://itk.mitre.org/getting-the-most-out-of-hybrid-workshops/",
+        ],
+      },
+      {
+        heading: "Plan One Way to Change the Cue",
+        paragraphs: [
+          "If the task or return time changes, repeat the full instruction. For example: 'Return at 6:25 p.m. Sydney time. Still bring one idea.' Ask the table host and online co-host to repeat the correction in their groups. If the instructions will not change, a plain-text card and a printout may be all you need.",
+          "For the same changing cue across groups, you can rehearse with ChantLive. Add the original cue and the revision as separate chants in a fictional event. Open Participant Access for the participant link, select Go Live, then use Push Live on each cue in turn. Ask a helper to check the participant link after the change. Keep the table card and online co-host as alternatives; live updates need internet access.",
+        ],
+      },
+      {
+        heading: "Check With One Person in Each Setting",
+        paragraphs: [
+          "Have one helper use only the table card and another join from a phone as a remote participant. After the change, ask each what they would do, when they would return and how they would get help. Do not show them the organiser's screen. Fix the first place their answers diverge.",
+          "If you try ChantLive for a real workshop, note which cue people saw after reopening the link and whether they needed the fallback. Share a specific observation with the project, without names or private event details: https://github.com/DEVECTUS/ChantLive/issues",
+        ],
+      },
+    ],
+  },
+  {
     slug: "announce-last-minute-event-room-change",
     title: "How to Announce a Last-Minute Room Change",
     description: "Use a short notice and a two-point check to help attendees find the new room, even when they have an old schedule or no phone.",

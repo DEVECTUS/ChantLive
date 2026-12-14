@@ -4,6 +4,14 @@ All notable public changes to ChantLive are generated from `shared/changelog.jso
 
 Use GitHub Issues and pull requests for implementation details, then add approved user-facing changes to the structured changelog data before a release.
 
+## 1.1.108 - 14 December 2026
+
+A practical guide to sharing breakout instructions in a hybrid workshop.
+
+### Documentation
+
+- Hybrid workshop breakout instructions guide: Use a reusable cue card and check that people joining from the room or online get the same instructions. [Read the guide](/blog/share-hybrid-workshop-breakout-instructions)
+
 ## 1.1.107 - 7 December 2026
 
 A practical guide to announcing a last-minute room change.
